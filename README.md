@@ -1,4 +1,4 @@
-# Speech Recognition Overlay
+# Speech Recognition Overlay(WORK IN PROGRESS)
 
 Real-time speech-to-text overlay that displays transcribed speech in a transparent window on top of other applications.
 
@@ -27,3 +27,4 @@ python speech_app.py
 - Working microphone
 
 - See `requirements.txt` for Python packages
+
