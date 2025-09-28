@@ -9,7 +9,7 @@ Real-time speech-to-text overlay that displays transcribed speech in a transpare
    pip install -r requirements.txt
    ```
 2. Ensure `vosk-model-en-us-0.22` folder is in the project directory
-   - Download from [Vosk Models](https://alphacephei.com/vosk/models) if missing
+   - Download from [Vosk Models](https://alphacephei.com/vosk/models) 
 
 ## Usage
 
@@ -25,4 +25,5 @@ python speech_app.py
 
 - Python 3.7+
 - Working microphone
+
 - See `requirements.txt` for Python packages
